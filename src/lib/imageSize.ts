@@ -44,19 +44,14 @@ async function measureLocal(publicPath: string): Promise<Dimensions> {
 }
 
 /**
- * Uses the dimensions stored with a memory whenever they're there. In
- * production that's all there is: the files under public/memories aren't
- * available to the server (see next.config.ts), and uploads in the inbox are
- * never downloaded just to measure them — doing that on every cold start is
- * what most likely used up the Blob transfer limit before. Locally, and for
- * the gallery, a missing size is still read from the file.
+ * Measures an image by its path under /public (the gallery and shared
+ * memories, bundled read-only with every deploy). Videos aren't probed — a sensible landscape
+ * default is used, only to reserve space in the scatter layout.
  */
 export async function getMediaDimensions(
   src: string,
-  kind: "image" | "video",
-  known?: { width?: number | null; height?: number | null }
+  kind: "image" | "video"
 ): Promise<Dimensions> {
-  if (known?.width && known.height) return { width: known.width, height: known.height };
   if (kind === "video") return DEFAULT_VIDEO;
-  return src.startsWith("/") ? measureLocal(src) : DEFAULT_IMAGE;
+  return measureLocal(src);
 }
