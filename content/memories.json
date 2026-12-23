@@ -6,7 +6,9 @@
     "media": [
       {
         "url": "/memories/441c5805-2d7c-46f6-8ac2-0961c4456403.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 3024,
+        "height": 4032
       }
     ]
   },
@@ -23,7 +25,9 @@
     "media": [
       {
         "url": "/memories/1a34e5fb-ecb6-4237-8bdf-769b8129a910.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 900,
+        "height": 1600
       }
     ]
   },
@@ -34,7 +38,9 @@
     "media": [
       {
         "url": "/memories/b1f8aa68-0f4e-474b-97cc-187f0df2011e.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 901
       }
     ]
   },
@@ -45,7 +51,9 @@
     "media": [
       {
         "url": "/memories/5481b7c3-1817-464c-b83c-dcf945655186.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 2160,
+        "height": 3840
       }
     ]
   },
@@ -62,7 +70,9 @@
     "media": [
       {
         "url": "/memories/5cbcf9fc-4d8b-4b49-bdf3-b09f503ca53d.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 3000,
+        "height": 4000
       }
     ]
   },
@@ -73,7 +83,9 @@
     "media": [
       {
         "url": "/memories/1bc5cc77-43e0-4364-ba75-762b0d10723b.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 2048,
+        "height": 1498
       }
     ]
   },
@@ -84,7 +96,9 @@
     "media": [
       {
         "url": "/memories/67cecc89-2648-44f4-8edb-871fdbe564cd.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1066
       }
     ]
   },
@@ -95,7 +109,9 @@
     "media": [
       {
         "url": "/memories/83b1ddbb-d05e-434d-9a0b-4933c974c152.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 720,
+        "height": 960
       }
     ]
   },
@@ -106,7 +122,9 @@
     "media": [
       {
         "url": "/memories/e9cb0ef3-d7d1-425e-a7e2-27242fee5b88.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1137,
+        "height": 1628
       }
     ]
   },
@@ -117,7 +135,9 @@
     "media": [
       {
         "url": "/memories/fa846d3f-6afc-40b4-ac13-fc442b726ae5.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1631,
+        "height": 1099
       }
     ]
   },
@@ -128,7 +148,9 @@
     "media": [
       {
         "url": "/memories/d2c4c681-7ff7-4dd7-8040-87243ab38ed2.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 2007,
+        "height": 1145
       }
     ]
   },
@@ -139,27 +161,39 @@
     "media": [
       {
         "url": "/memories/515763d7-3ff7-4718-bdfe-74b13c8be2ab.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 2048,
+        "height": 1498
       },
       {
         "url": "/memories/093e0f61-c265-46e3-b211-9f7c3879e846.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1200
       },
       {
         "url": "/memories/2a343a34-1afb-43c4-93dc-84e4b892eda4.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1581,
+        "height": 1095
       },
       {
         "url": "/memories/3016c929-8f54-472e-af01-2f0a87610831.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1675,
+        "height": 1060
       },
       {
         "url": "/memories/42868c80-dbe9-4bd5-aaae-93a49c72978f.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1649,
+        "height": 1122
       },
       {
         "url": "/memories/f6a5ce93-9fe0-4124-abf0-c9c76b293da7.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1674,
+        "height": 1107
       }
     ]
   },
@@ -170,7 +204,9 @@
     "media": [
       {
         "url": "/memories/c9f89930-779f-4bda-a035-6da16b99d5aa.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1730,
+        "height": 1083
       }
     ]
   },
@@ -181,7 +217,9 @@
     "media": [
       {
         "url": "/memories/6f9d9f78-e70f-4c89-8d90-5c7a33f4d810.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 956,
+        "height": 1074
       }
     ]
   },
@@ -210,7 +248,9 @@
     "media": [
       {
         "url": "/memories/0290b6c9-7875-4f09-be40-bbc281a640f6.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 4032,
+        "height": 3024
       }
     ]
   },
@@ -227,23 +267,33 @@
     "media": [
       {
         "url": "/memories/ff813b7e-a66f-48ec-827f-94b514094d71.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1592
       },
       {
         "url": "/memories/2433032f-8838-4b10-a7de-f8274a62f800.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1200
       },
       {
         "url": "/memories/dee0e168-0d11-467f-b340-b28d987c6d61.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1200,
+        "height": 1600
       },
       {
         "url": "/memories/d33fe0ce-959f-4c3d-bdbb-3e70397bae02.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1536,
+        "height": 2048
       },
       {
         "url": "/memories/dfaebe6a-4be2-40be-a43a-cb848d67c1bd.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1200
       }
     ]
   },
@@ -266,11 +316,15 @@
     "media": [
       {
         "url": "/memories/94ec176d-2554-49ad-956d-73fc7de59d34.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 3648,
+        "height": 2736
       },
       {
         "url": "/memories/f453db27-1e6d-4900-9cb9-12b06c234ca0.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 3648,
+        "height": 2736
       }
     ]
   },
@@ -281,7 +335,9 @@
     "media": [
       {
         "url": "/memories/81e7713d-a1e5-4dd2-b796-bf1fc8d2408c.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 768,
+        "height": 1024
       }
     ]
   },
@@ -292,27 +348,39 @@
     "media": [
       {
         "url": "/memories/1d9a1532-7127-4888-97e7-8b10f6420a0b.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1200
       },
       {
         "url": "/memories/66c5fc0c-4e77-4323-82f1-a5b12d63eb94.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1200
       },
       {
         "url": "/memories/8d7ddbd3-fc33-4ca0-bc9e-4cba3727b424.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1200,
+        "height": 1600
       },
       {
         "url": "/memories/bed27e17-4bd3-41ed-b9e3-43155a4be6a6.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 640,
+        "height": 480
       },
       {
         "url": "/memories/864cb687-0551-4162-818c-46003157d6f0.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1152,
+        "height": 864
       },
       {
         "url": "/memories/d00885a2-31e9-4e2a-aaf7-be18a1890104.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1200
       }
     ]
   },
@@ -323,7 +391,9 @@
     "media": [
       {
         "url": "/memories/7bdac80f-fd76-45ad-b88a-eeb6c48ac159.png",
-        "kind": "image"
+        "kind": "image",
+        "width": 1254,
+        "height": 1254
       }
     ]
   },
@@ -340,7 +410,9 @@
     "media": [
       {
         "url": "/memories/32d6295d-d5ac-4650-841c-9f28e5bbf294.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 3024,
+        "height": 4032
       }
     ]
   },
@@ -351,7 +423,9 @@
     "media": [
       {
         "url": "/memories/abcbb347-2590-472e-8b3f-1a4e1f17d522.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 5184,
+        "height": 3888
       }
     ]
   },
@@ -362,7 +436,9 @@
     "media": [
       {
         "url": "/memories/c04decac-3763-4534-90a1-456576ce388f.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 3648,
+        "height": 2736
       }
     ]
   },
@@ -373,7 +449,9 @@
     "media": [
       {
         "url": "/memories/f6b4b6fb-3d76-4a2c-9416-9f1607639ecf.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1200
       }
     ]
   },
@@ -384,7 +462,9 @@
     "media": [
       {
         "url": "/memories/f4fb5895-fe35-40e6-a9dc-006df7fea6a4.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 4032,
+        "height": 3024
       }
     ]
   },
@@ -395,7 +475,9 @@
     "media": [
       {
         "url": "/memories/8d307523-5c67-46a2-a907-da4116ac7c4c.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1280,
+        "height": 960
       }
     ]
   },
@@ -406,7 +488,9 @@
     "media": [
       {
         "url": "/memories/6609368a-664c-4c85-ab23-040d2d2b0642.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1200,
+        "height": 1600
       }
     ]
   },
@@ -417,7 +501,9 @@
     "media": [
       {
         "url": "/memories/f8df389d-5776-4144-96cc-88d5a99d1365.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1280,
+        "height": 960
       }
     ]
   },
@@ -428,7 +514,9 @@
     "media": [
       {
         "url": "/memories/751ecd82-5bcd-494a-9d97-c6589532f3ee.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1200
       }
     ]
   },
@@ -439,7 +527,9 @@
     "media": [
       {
         "url": "/memories/c7c85f64-8497-46dc-bb7e-6256e3e9c3de.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1200
       }
     ]
   },
@@ -450,7 +540,9 @@
     "media": [
       {
         "url": "/memories/e58058d8-54bc-4e01-b5f7-bb3697b3f567.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 640,
+        "height": 480
       }
     ]
   },
@@ -461,27 +553,39 @@
     "media": [
       {
         "url": "/memories/fd4dbf5e-3ef4-4f16-8f46-7f2b8d75fe93.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 640,
+        "height": 480
       },
       {
         "url": "/memories/c75e6150-9ca5-4737-9e6d-2bb0497044e1.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1200
       },
       {
         "url": "/memories/54c90942-a865-4ded-b846-63897271feb8.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1200
       },
       {
         "url": "/memories/33178ee2-a525-4300-a997-1f14e4c5dd08.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1200,
+        "height": 1600
       },
       {
         "url": "/memories/deddd496-9e0f-4732-a000-a128ae0525ae.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1200
       },
       {
         "url": "/memories/1cac5f94-e037-4149-bf2c-08274e9405b8.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1200
       }
     ]
   },
@@ -498,11 +602,15 @@
     "media": [
       {
         "url": "/memories/c301d5dd-cc65-489c-b1a7-38d5b67c5e3a.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 4031,
+        "height": 2547
       },
       {
         "url": "/memories/2706549a-1f9c-43d8-b479-9ca3e7d011ca.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 2270,
+        "height": 3218
       }
     ]
   },
@@ -519,7 +627,9 @@
     "media": [
       {
         "url": "/memories/d8488440-c0ac-4581-af3d-4787b1141b35.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 964,
+        "height": 825
       }
     ]
   },
@@ -536,7 +646,9 @@
     "media": [
       {
         "url": "/memories/790a5f15-0cea-4cb0-aa34-5748453d67ac.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1080,
+        "height": 533
       }
     ]
   },
@@ -565,7 +677,9 @@
     "media": [
       {
         "url": "/memories/cb72eb14-f69d-491f-b472-625c90a59286.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 4111,
+        "height": 3254
       }
     ]
   },
@@ -582,11 +696,15 @@
     "media": [
       {
         "url": "/memories/73533bfe-3bb0-4bf8-98f9-99663bed33b4.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 2048,
+        "height": 1153
       },
       {
         "url": "/memories/feacf560-882f-41d7-bcb9-8c135799d233.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 750,
+        "height": 1334
       },
       {
         "url": "/memories/ee816e1d-39d6-48a1-aae3-19e8d00872be.mp4",
@@ -611,11 +729,15 @@
     "media": [
       {
         "url": "/memories/c4908b43-5eb8-4243-aa6f-1cd7c8320540.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 4000,
+        "height": 2252
       },
       {
         "url": "/memories/637eb758-b023-4a2e-990a-32f4ef7b08e9.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 2252,
+        "height": 4000
       }
     ]
   },
@@ -632,7 +754,9 @@
     "media": [
       {
         "url": "/memories/3e11063d-1c9d-4cc5-b045-9a7f61062bb8.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1200
       }
     ]
   },
@@ -643,7 +767,9 @@
     "media": [
       {
         "url": "/memories/a85d0385-2c5a-4296-83d1-c5921296702c.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1200
       }
     ]
   },
@@ -654,11 +780,15 @@
     "media": [
       {
         "url": "/memories/34ccbb75-040f-4315-8490-23e90a03d928.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 201,
+        "height": 369
       },
       {
         "url": "/memories/c7af523f-6198-489b-85e1-313abb6f3ddc.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1488,
+        "height": 1600
       }
     ]
   },
@@ -669,11 +799,15 @@
     "media": [
       {
         "url": "/memories/40083ae7-18a0-44e3-9127-f534ad651a65.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1200,
+        "height": 1600
       },
       {
         "url": "/memories/0523f6bc-59b0-4ecf-9a98-fd519c36c04b.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1599,
+        "height": 1072
       }
     ]
   },
@@ -684,27 +818,39 @@
     "media": [
       {
         "url": "/memories/6c14c587-f1af-48c7-a581-64e7e9afad81.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 2304,
+        "height": 3072
       },
       {
         "url": "/memories/34b8b745-02fd-483f-98e8-0b7b605a146e.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 3072,
+        "height": 2304
       },
       {
         "url": "/memories/05b60f4f-464e-4db8-aef7-8a287cff9401.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 3072,
+        "height": 2304
       },
       {
         "url": "/memories/71f50a5b-bf3f-4b66-a562-94ab90ec4d83.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 640,
+        "height": 480
       },
       {
         "url": "/memories/939fe482-2a15-4077-985c-731113b587ae.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 640,
+        "height": 480
       },
       {
         "url": "/memories/1fb8eea7-a297-40c4-bb26-84bbd45a3bad.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 640,
+        "height": 480
       }
     ]
   },
@@ -721,19 +867,27 @@
     "media": [
       {
         "url": "/memories/753abf07-352d-42f7-acb2-11ec11bb655e.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 984,
+        "height": 1462
       },
       {
         "url": "/memories/bf64768d-4d43-4587-b60f-0f535d9f51f9.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 3024,
+        "height": 4032
       },
       {
         "url": "/memories/ddd5f626-617a-4db0-a494-b287d8b3dc89.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 640,
+        "height": 480
       },
       {
         "url": "/memories/54df4a64-864b-404a-930e-398cfa9cae0b.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 3072,
+        "height": 2304
       },
       {
         "url": "/memories/7cc72cd3-458c-4cb3-b456-3b3d659d6a34.mov",
@@ -752,7 +906,9 @@
     "media": [
       {
         "url": "/memories/ff57765c-9595-4cc9-851c-b65cdb62fe78.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 4027,
+        "height": 2368
       }
     ]
   },
@@ -769,19 +925,27 @@
     "media": [
       {
         "url": "/memories/53ef4912-fd65-4d71-a2fb-f6b8284d71ba.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1125,
+        "height": 1052
       },
       {
         "url": "/memories/f3ea7c53-e899-4440-828c-7bfc99b50082.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1280,
+        "height": 960
       },
       {
         "url": "/memories/29455505-c39d-457f-ba33-224139313969.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 2592,
+        "height": 1944
       },
       {
         "url": "/memories/8ef456a4-777d-499d-89e6-a1b899aab376.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 3648,
+        "height": 2056
       }
     ]
   },
@@ -792,7 +956,9 @@
     "media": [
       {
         "url": "/memories/085403ee-4fc7-48c0-9044-d50ccd933a5b.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 2851,
+        "height": 1911
       }
     ]
   },
@@ -803,7 +969,9 @@
     "media": [
       {
         "url": "/memories/bf8db574-af5c-4210-b927-8b9c8243bed9.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 2562,
+        "height": 1978
       }
     ]
   },
@@ -814,7 +982,9 @@
     "media": [
       {
         "url": "/memories/28cef0ac-b665-4e98-b6b0-094883e75f24.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 3481,
+        "height": 2720
       }
     ]
   },
@@ -825,11 +995,15 @@
     "media": [
       {
         "url": "/memories/dea13dea-12a5-4dfd-b4e5-157e815c9e24.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 778,
+        "height": 786
       },
       {
         "url": "/memories/09d8c819-fda7-4d98-8651-acb35a32906f.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1091,
+        "height": 772
       }
     ]
   },
@@ -840,7 +1014,9 @@
     "media": [
       {
         "url": "/memories/7aa93f78-8ca4-4f4e-9e61-100ce98895e9.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1943,
+        "height": 1536
       }
     ]
   },
@@ -851,7 +1027,9 @@
     "media": [
       {
         "url": "/memories/5f0c1f99-4395-4fc6-a5a8-f70943a63139.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 2939,
+        "height": 1747
       }
     ]
   },
@@ -862,7 +1040,9 @@
     "media": [
       {
         "url": "/memories/4a6b67cc-267d-4f4c-8eb9-e3d7955951d0.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1016,
+        "height": 705
       }
     ]
   },
@@ -873,23 +1053,33 @@
     "media": [
       {
         "url": "/memories/8750ecca-8d30-4304-bc04-9d7095040ce7.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 2040,
+        "height": 1530
       },
       {
         "url": "/memories/3bbd184d-72e5-469f-8916-b8a2c3f039da.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 2040,
+        "height": 1530
       },
       {
         "url": "/memories/d202384b-d0c0-4422-8467-6b70a4c295d9.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 2040,
+        "height": 1530
       },
       {
         "url": "/memories/5144c67f-97a9-4cdb-af0a-5d7405b24526.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1530,
+        "height": 2040
       },
       {
         "url": "/memories/aefb096e-9c54-457f-8c01-980d50461a1e.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1530,
+        "height": 2040
       }
     ]
   },
@@ -900,7 +1090,9 @@
     "media": [
       {
         "url": "/memories/5de8d4e8-51b6-4d4d-bb0a-ac8c0f4dbb91.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 480,
+        "height": 640
       }
     ]
   },
@@ -911,7 +1103,9 @@
     "media": [
       {
         "url": "/memories/f27eecac-5cbb-4a1e-b1cf-e941f5f16fda.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1332
       }
     ]
   },
@@ -922,27 +1116,39 @@
     "media": [
       {
         "url": "/memories/b5f9ba49-17db-42e3-81cb-159041f5c446.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1200
       },
       {
         "url": "/memories/ddd4a213-9d40-4814-86c0-f22b323aa9fd.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1200
       },
       {
         "url": "/memories/ce06f14a-f57d-4adb-8526-da2dba373acc.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 2608,
+        "height": 3880
       },
       {
         "url": "/memories/2e891b34-7523-4326-8fdb-77aa3bfa2e24.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 2711,
+        "height": 1982
       },
       {
         "url": "/memories/0f28727b-78ff-4c65-adb5-59481351760d.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1835,
+        "height": 2674
       },
       {
         "url": "/memories/fcf7ad1c-b212-488d-8962-0b7bc92f72fc.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1200,
+        "height": 1600
       }
     ]
   },
@@ -953,7 +1159,9 @@
     "media": [
       {
         "url": "/memories/0e99a2a0-8094-45cb-8336-0fd1c7898b92.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1835,
+        "height": 2674
       }
     ]
   },
@@ -964,7 +1172,9 @@
     "media": [
       {
         "url": "/memories/24fadf9e-6870-45e3-9f88-7d89dc6c1dc6.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 2048,
+        "height": 1536
       }
     ]
   },
@@ -975,7 +1185,9 @@
     "media": [
       {
         "url": "/memories/2854dc41-8998-4351-92e9-f284a3ca4c32.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1200
       }
     ]
   },
@@ -986,7 +1198,9 @@
     "media": [
       {
         "url": "/memories/03050f5d-0798-44c4-86b8-10ac4c542b2f.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1125,
+        "height": 776
       }
     ]
   },
@@ -997,7 +1211,9 @@
     "media": [
       {
         "url": "/memories/7ddfd9fd-0955-40cd-92f8-73d425b16235.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1123,
+        "height": 758
       }
     ]
   },
@@ -1008,7 +1224,9 @@
     "media": [
       {
         "url": "/memories/66a6542c-9f44-4625-8dec-300752cea5e0.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1818,
+        "height": 2048
       }
     ]
   },
@@ -1019,7 +1237,9 @@
     "media": [
       {
         "url": "/memories/3071e4e3-a30a-43e6-9835-67d582e853d9.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1126,
+        "height": 568
       }
     ]
   },
@@ -1030,7 +1250,9 @@
     "media": [
       {
         "url": "/memories/130ccf83-a2cb-45b8-bb76-24c7ff7aa266.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1200
       }
     ]
   },
@@ -1041,7 +1263,9 @@
     "media": [
       {
         "url": "/memories/809265e5-0a5c-49f1-96e1-21c755f67b4b.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1600
       }
     ]
   },
@@ -1052,19 +1276,27 @@
     "media": [
       {
         "url": "/memories/b9556cd3-beca-4cb2-8fd6-494a9702c958.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1200
       },
       {
         "url": "/memories/4bd7f7b1-f348-420f-ab9a-8458d82b6227.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1200
       },
       {
         "url": "/memories/17f9598e-299b-48fd-8c73-fbfe8c15adbb.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 768,
+        "height": 1024
       },
       {
         "url": "/memories/758713e3-cfa9-4fc4-965e-7fcfb853836c.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 750,
+        "height": 1334
       }
     ]
   },
@@ -1075,7 +1307,9 @@
     "media": [
       {
         "url": "/memories/f34f5c82-b979-4650-b2f4-913a6a46e207.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1200
       }
     ]
   },
@@ -1092,11 +1326,15 @@
     "media": [
       {
         "url": "/memories/da0a4a9a-f019-43b9-b2f8-dc863251e5f0.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1080,
+        "height": 2168
       },
       {
         "url": "/memories/6ed4be6c-7671-48d4-a571-2e342309128c.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1019,
+        "height": 1654
       }
     ]
   },
@@ -1107,15 +1345,21 @@
     "media": [
       {
         "url": "/memories/228817c3-fbd7-4681-947a-a45112d1663a.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1179,
+        "height": 2556
       },
       {
         "url": "/memories/fec8e4b8-7966-4c22-aa0a-930154e7b9ff.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 640,
+        "height": 480
       },
       {
         "url": "/memories/335f324b-5425-4a6f-9e48-5b01b6a3512d.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1536,
+        "height": 2048
       }
     ]
   },
@@ -1144,15 +1388,21 @@
     "media": [
       {
         "url": "/memories/2a6fd77b-d150-46e7-b89e-9c87e286c1ae.webp",
-        "kind": "image"
+        "kind": "image",
+        "width": 640,
+        "height": 853
       },
       {
         "url": "/memories/80b4566a-a00e-4ab9-9044-e587110e366d.webp",
-        "kind": "image"
+        "kind": "image",
+        "width": 640,
+        "height": 853
       },
       {
         "url": "/memories/5694b48c-a774-4c0a-95fb-ea00b3d0b3e1.webp",
-        "kind": "image"
+        "kind": "image",
+        "width": 640,
+        "height": 1138
       }
     ]
   },
@@ -1163,7 +1413,9 @@
     "media": [
       {
         "url": "/memories/738d6b99-de4d-42ef-819f-37b9a6fb939c.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1179,
+        "height": 2556
       }
     ]
   },
@@ -1180,7 +1432,9 @@
     "media": [
       {
         "url": "/memories/80fdb83f-0543-4f5a-a54b-14ea34a16284.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1200,
+        "height": 1600
       }
     ]
   },
@@ -1191,7 +1445,9 @@
     "media": [
       {
         "url": "/memories/1eb4a47f-c8e3-4a5f-8c20-cb50fe2a8a3c.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1201,
+        "height": 1285
       }
     ]
   },
@@ -1202,7 +1458,9 @@
     "media": [
       {
         "url": "/memories/054f2379-ff48-460f-b6f8-0ea29b6c7e89.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 942,
+        "height": 693
       }
     ]
   },
@@ -1213,19 +1471,27 @@
     "media": [
       {
         "url": "/memories/fe7db875-8afb-40eb-a173-10096c4fe3a5.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 4284,
+        "height": 5712
       },
       {
         "url": "/memories/51b0795c-4ac5-41d3-b1bb-bbcd0fb4c2f9.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 3024,
+        "height": 4032
       },
       {
         "url": "/memories/a2e83ee3-e269-4a7b-97d9-c8070380c801.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 640,
+        "height": 640
       },
       {
         "url": "/memories/1fe31cf4-ff9f-49f7-9f9d-9cd24325a469.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 720,
+        "height": 960
       }
     ]
   },
@@ -1236,15 +1502,21 @@
     "media": [
       {
         "url": "/memories/45f54398-8c3d-4974-a82f-40573c2c815c.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1327,
+        "height": 743
       },
       {
         "url": "/memories/d746806b-d5fb-4343-bc5d-89c53721e203.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 800,
+        "height": 600
       },
       {
         "url": "/memories/3044a1c5-efe9-4fdf-9edf-06c16f1457fc.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1179,
+        "height": 2556
       }
     ]
   },
@@ -1261,7 +1533,9 @@
     "media": [
       {
         "url": "/memories/3094f198-f61d-4050-928e-0e40d18af890.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1080,
+        "height": 1920
       }
     ]
   },
@@ -1278,11 +1552,15 @@
     "media": [
       {
         "url": "/memories/caa55152-e565-4b94-8c6d-dd66ff3ad6ef.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 3024,
+        "height": 4032
       },
       {
         "url": "/memories/959793b0-b504-4050-8659-f090f26ea3f3.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 4032,
+        "height": 3024
       }
     ]
   },
@@ -1293,7 +1571,9 @@
     "media": [
       {
         "url": "/memories/5a6dcb98-e5a8-480f-8a90-70264a2f3fce.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1220,
+        "height": 2712
       }
     ]
   },
@@ -1310,15 +1590,21 @@
     "media": [
       {
         "url": "/memories/3561e116-0e2a-4ec3-8fae-ce1658df1a82.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1086,
+        "height": 1448
       },
       {
         "url": "/memories/ef485b0b-1fe0-4340-9b54-7be0ceb0dfc4.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1448,
+        "height": 1086
       },
       {
         "url": "/memories/e4c67fa0-9b7f-4094-8d79-fddc8e47020a.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1448,
+        "height": 1086
       }
     ]
   },
@@ -1341,7 +1627,9 @@
     "media": [
       {
         "url": "/memories/d6329f78-1b63-42c5-bc41-94141606de03.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1206,
+        "height": 1558
       }
     ]
   },
@@ -1352,7 +1640,9 @@
     "media": [
       {
         "url": "/memories/6c58caf9-bc5a-479d-adea-433affc62958.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1206,
+        "height": 1631
       }
     ]
   },
@@ -1363,7 +1653,9 @@
     "media": [
       {
         "url": "/memories/9431760e-7931-4ee5-9460-66228da8270b.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 320,
+        "height": 240
       }
     ]
   },
@@ -1380,7 +1672,9 @@
     "media": [
       {
         "url": "/memories/b2287117-ffba-4334-a918-3c4a876f6843.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1200
       }
     ]
   },
@@ -1391,7 +1685,9 @@
     "media": [
       {
         "url": "/memories/235fe6db-f3c5-4f89-9fcd-57a458e41702.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1600,
+        "height": 1200
       }
     ]
   },
@@ -1402,7 +1698,9 @@
     "media": [
       {
         "url": "/memories/b6d79761-7ce5-4d09-9b07-a17491a2ece3.png",
-        "kind": "image"
+        "kind": "image",
+        "width": 1490,
+        "height": 997
       }
     ]
   },
@@ -1413,7 +1711,9 @@
     "media": [
       {
         "url": "/memories/5dbda519-938d-4a46-9f24-3fd4518561a5.png",
-        "kind": "image"
+        "kind": "image",
+        "width": 1354,
+        "height": 1080
       }
     ]
   },
@@ -1424,7 +1724,9 @@
     "media": [
       {
         "url": "/memories/4efe4434-5270-40ef-bed5-ecca135b20b8.png",
-        "kind": "image"
+        "kind": "image",
+        "width": 1621,
+        "height": 1080
       }
     ]
   },
@@ -1447,7 +1749,9 @@
     "media": [
       {
         "url": "/memories/71d35814-a0e7-44c4-a239-9557e9762452.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1200,
+        "height": 1600
       }
     ]
   },
@@ -1458,7 +1762,9 @@
     "media": [
       {
         "url": "/memories/6a4907f4-9297-4527-b8d4-0105b7b89309.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 3024,
+        "height": 4032
       }
     ]
   },
@@ -1469,7 +1775,9 @@
     "media": [
       {
         "url": "/memories/3c0cff31-da6b-46a6-bac2-8bb2cb78eadd.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 4032,
+        "height": 3024
       }
     ]
   },
@@ -1480,7 +1788,9 @@
     "media": [
       {
         "url": "/memories/4bd670fb-a4d3-4a0a-9335-b1ebca0d1816.png",
-        "kind": "image"
+        "kind": "image",
+        "width": 1206,
+        "height": 2622
       }
     ]
   },
@@ -1491,7 +1801,9 @@
     "media": [
       {
         "url": "/memories/af5b111d-a7e2-49f9-91b8-92d9f643bd78.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1206,
+        "height": 2086
       }
     ]
   },
@@ -1508,7 +1820,9 @@
     "media": [
       {
         "url": "/memories/11b162ab-a112-4288-ac01-0f67f7b3ae0c.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 4032,
+        "height": 3024
       }
     ]
   },
@@ -1519,7 +1833,9 @@
     "media": [
       {
         "url": "/memories/e842a7f0-43cd-4e5b-a29f-0cf591a19195.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1936,
+        "height": 2592
       }
     ]
   },
@@ -1530,7 +1846,9 @@
     "media": [
       {
         "url": "/memories/ff196ced-6ae9-4040-9165-cfb1afd85a73.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1200,
+        "height": 1600
       }
     ]
   },
@@ -1541,15 +1859,21 @@
     "media": [
       {
         "url": "/memories/f3cd2b18-8d3f-4bb2-afd2-453e4e33ed60.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 1200,
+        "height": 1600
       },
       {
         "url": "/memories/6f756576-72a1-458a-99b7-2e1f07df3bef.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 4032,
+        "height": 3024
       },
       {
         "url": "/memories/b47a3894-fe9a-48c9-afc7-38036beed2f2.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 4032,
+        "height": 3024
       }
     ]
   },
@@ -1560,7 +1884,9 @@
     "media": [
       {
         "url": "/memories/e9a652bd-9386-4345-b1b0-14888adb4ecc.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 3648,
+        "height": 2736
       }
     ]
   },
@@ -1571,7 +1897,9 @@
     "media": [
       {
         "url": "/memories/21af8fff-f6c3-4dad-9900-c8e48a46f481.jpg",
-        "kind": "image"
+        "kind": "image",
+        "width": 3024,
+        "height": 4032
       }
     ]
   }

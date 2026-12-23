@@ -1,8 +1,8 @@
 # Herdenkingssite
 
 Een rustige plek met herinneringen: foto's, video's en tekstjes, gebundeld
-rond één centrale foto en een officiële tekst. Het delen via de site staat
-uit — alle herinneringen staan als bestanden in de repository.
+rond één centrale foto en een officiële tekst. Bezoekers kunnen zelf iets
+delen; dat staat direct op de pagina.
 
 ## De site lokaal starten
 
@@ -60,25 +60,48 @@ straks online niet "gecached" worden. Dat is in de code al geregeld
 (`force-dynamic` in `src/app/page.tsx`) — belangrijk om te weten als er ooit
 een CDN of caching-laag voor gezet wordt.
 
-## De herinneringen
+## Hoe het delen werkt
 
-- Alle gedeelde herinneringen staan in
-  [`content/memories.json`](content/memories.json): per herinnering de naam
-  (`author_name`, of `null` voor anoniem), de tekst (`body`, of `null` voor
-  een losse foto/video), de datum (`created_at`) en de bijbehorende foto's
-  en video's (`media`).
-- De foto's en video's zelf staan in `public/memories/`.
-- Iets verwijderen: haal het blok uit `memories.json` (en eventueel het
-  bestand uit `public/memories/`). Iets toevoegen: zet het bestand in
-  `public/memories/` en voeg een blok toe in hetzelfde formaat.
-- Er is geen database, geen uploadformulier en geen beheerpagina meer.
+1. Iemand deelt iets via "Deel een herinnering" (`/deel`). Foto's worden in de
+   browser verkleind; video's mogen maximaal 25 MB zijn.
+2. Het staat meteen op de site. Het bericht en de bestanden staan dan nog in
+   de tijdelijke opslag bij Vercel (de "inbox").
+3. Af en toe zet jij de nieuwe herinneringen over naar dit project:
+
+   ```bash
+   npm run sync
+   ```
+
+   Dat downloadt alles, zet het in `content/memories.json` en
+   `public/memories/`, publiceert het via GitHub en wacht tot het live staat.
+   Pas daarna wordt de tijdelijke opslag leeggemaakt. Breekt het halverwege
+   af, dan is er niets kwijt: draai het gewoon opnieuw.
+
+Eens per week, of na een drukke periode, is genoeg. Raakt een gratis limiet
+van Vercel toch op, dan blijft alles wat al overgezet is gewoon zichtbaar.
+
+**Iets verwijderen**
+- Nieuw, nog niet overgezet: op `/beheer`, met het wachtwoord
+  (`ADMIN_PASSWORD`).
+- Al overgezet: haal het blok uit [`content/memories.json`](content/memories.json)
+  en verwijder het bestand uit `public/memories/`.
+
+**Zelf iets toevoegen**: zet het bestand in `public/memories/`, voeg een blok
+toe aan `memories.json` in hetzelfde formaat, commit dat en draai
+`npm run sync` — die vult de afmetingen van de foto in.
 
 ## Techniek (voor als je hier later iemand bij vraagt)
 
 - Next.js (App Router) + TypeScript + Tailwind.
-- Alles wordt uit bestanden in de repository geladen
-  ([`src/lib/memories.ts`](src/lib/memories.ts)); er zijn geen
-  omgevingsvariabelen, database of externe opslag nodig.
+- Vaste herinneringen: [`src/lib/memories.ts`](src/lib/memories.ts), uit
+  bestanden in de repository.
+- Inbox: [`src/lib/inbox.ts`](src/lib/inbox.ts). In productie Postgres plus
+  Vercel Blob; lokaal vanzelf SQLite (`data/memorial.db`) en `public/uploads/`,
+  beide buiten git.
+- Overzetten: [`scripts/sync.mjs`](scripts/sync.mjs) praat met
+  [`/api/sync`](src/app/api/sync/route.ts), beveiligd met `SYNC_SECRET`.
+- De afmetingen van foto's staan in `memories.json`, zodat de server nooit een
+  foto hoeft te downloaden om hem te meten.
 
 ## Live zetten op Vercel, met de domeinnaam van Hostnet
 
@@ -98,10 +121,19 @@ Vercel bouwt de site rechtstreeks vanuit die repository.
    nog de omgevingsvariabelen instellen (volgende stap), anders moet je na
    deze stap opnieuw deployen.
 
-**3. Geen opslag of omgevingsvariabelen nodig** — de site draait volledig
-op de bestanden uit de repository. Een eerder gekoppelde Postgres-database
-en Blob store kunnen in Vercel (Project → Storage) ontkoppeld en verwijderd
-worden.
+**3. Opslag koppelen** (Project → Storage):
+- **Postgres** (via Neon) en een **openbare Blob store** aanmaken en aan het
+  project koppelen. Vercel zet de benodigde variabelen zelf klaar.
+- Zolang een van beide ontbreekt, werkt de site gewoon, maar zonder
+  deelknop.
+
+**4. Omgevingsvariabelen** (Project → Settings → Environment Variables), met
+dezelfde waarden als in `.env.local`:
+- `ADMIN_PASSWORD` — wachtwoord voor `/beheer`.
+- `SESSION_SECRET` — ondertekent de inlogsessie.
+- `SYNC_SECRET` — sleutel voor `npm run sync`.
+
+Daarna één keer opnieuw deployen, zodat de variabelen meegenomen worden.
 
 **5. Domeinnaam koppelen** (Project → Settings → Domains):
 1. Vul `niekvanboekel.nl` in en klik "Add". Vercel laat dan zien welke

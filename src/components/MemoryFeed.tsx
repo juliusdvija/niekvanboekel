@@ -6,13 +6,13 @@ import { ScatterViewToggle } from "@/components/ScatterViewToggle";
 
 async function toScatterEntry(item: FeedItem): Promise<ScatterEntry> {
   if (item.type === "photo") {
-    const { width, height } = await getMediaDimensions(item.src, item.kind);
+    const { width, height } = await getMediaDimensions(item.src, item.kind, item);
     return { id: item.id, type: "photo", src: item.src, kind: item.kind, width, height };
   }
 
   const mediaAspects = await Promise.all(
     item.post.media.map(async (media) => {
-      const { width, height } = await getMediaDimensions(media.url, media.kind);
+      const { width, height } = await getMediaDimensions(media.url, media.kind, media);
       return height / width;
     })
   );

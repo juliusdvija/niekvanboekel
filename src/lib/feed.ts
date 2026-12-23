@@ -3,7 +3,7 @@ import type { GalleryImage } from "@/lib/gallery";
 
 export type FeedItem =
   | { type: "post"; id: string; timestamp: number; post: PostWithMedia }
-  | { type: "photo"; id: string; timestamp: number; src: string; kind: "image" | "video" };
+  | { type: "photo"; id: string; timestamp: number; src: string; kind: "image" | "video"; width?: number | null; height?: number | null };
 
 export function buildFeedItems(
   posts: PostWithMedia[],
@@ -36,6 +36,8 @@ export function buildFeedItems(
           timestamp,
           src: media.url,
           kind: media.kind,
+          width: media.width,
+          height: media.height,
         });
       }
     }
