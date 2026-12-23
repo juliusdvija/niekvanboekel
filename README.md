@@ -109,13 +109,13 @@ De domeinnaam blijft gewoon bij Hostnet geregistreerd — je wijst 'm alleen
 naar Vercel. Vercel is waar de site zelf continu draait; dat is nodig omdat
 dit geen statische pagina is maar een applicatie die formulieren verwerkt.
 
-**1. Code staat al op GitHub** — [`bobinteractivestudios/niekvanboekel`](https://github.com/bobinteractivestudios/niekvanboekel).
+**1. Code staat al op GitHub** — [`juliusdvija/niekvanboekel`](https://github.com/juliusdvija/niekvanboekel).
 Vercel bouwt de site rechtstreeks vanuit die repository.
 
 **2. Vercel-account + project**
 1. Ga naar [vercel.com](https://vercel.com) en log in (bijvoorbeeld met je
    GitHub-account — dat maakt de koppeling met de repository het makkelijkst).
-2. "Add New" → "Project" → kies `bobinteractivestudios/niekvanboekel`.
+2. "Add New" → "Project" → kies `juliusdvija/niekvanboekel`.
 3. Bij het instellen van het project: laat de standaardinstellingen staan
    (Vercel herkent Next.js automatisch) en klik nog niet op "Deploy" — eerst
    nog de omgevingsvariabelen instellen (volgende stap), anders moet je na
